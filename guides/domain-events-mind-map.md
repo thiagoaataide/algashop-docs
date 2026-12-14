@@ -247,7 +247,7 @@ class CustomerEventListenerIT {
 }
 ```
 
-O `ShippingCostServiceTestIT` indicado usa a mesma base de integração:
+O `ShippingCostServiceIT` indicado usa a mesma base de integração:
 `@SpringBootTest` e dependências reais injetadas. Para eventos, acrescente um
 publisher e mocks ou spies apenas nos limites cuja interação precisa ser
 observada.
